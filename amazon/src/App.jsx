@@ -190,13 +190,15 @@
 
 
 
-Formhandling //
+//Formhandling //
 import React from 'react'
-import Formhandling from './pages/Formhandling'
+import Applicationfilter from './pages/Applicationfilter'
 const App = () => {
   return (
     <div>
-      <Formhandling/>
+      {/* <Formhandling/> */}
+
+      <Applicationfilter/>
     </div>
   )
 }
