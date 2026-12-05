@@ -1,37 +1,17 @@
-import { createContext, useState } from "react";
 
+import { createContext } from 'react';
 
-const UserContext = createContext()
+const UserContext = createContext();
 
+export const UserProvider = ({ children }) => {
 
-export function UserProvider({ children }) {
-
-
-    const [lightMode, setLightMode] = useState(true)
-
-   const user ={
-        userName : 'karan'
-
-
-   }
-
-
-    const toggelMode = () => {
-        setLightMode(!lightMode)
-    }
-
-
+    const name = 'Karan';
 
     return (
-        <UserContext.Provider value={{  toggelMode, lightMode, setLightMode, user }}>
+        <UserContext.Provider value={name}>
             {children}
         </UserContext.Provider>
-    )
+    );
+};
 
-
-
-}
-
-
-
-export default UserContext
+export default UserContext;

@@ -287,17 +287,67 @@
 
 
 
-import React from 'react'
-import ShowScreen from './pages/ShowScreen'
-const App = () => {
-  return (
-    <div>
-      <ShowScreen/>
-    </div>
-  )
+// import React from 'react'
+// import ShowScreen from './pages/ShowScreen'
+// const App = () => {
+//   return (
+//     <div>
+//       <ShowScreen/>
+//     </div>
+//   )
+// }
+
+// export default App
+
+
+import React from 'react';
+
+import Theme from './components/Theme';
+import User from './components/User';
+import Language from './components/Language';
+import Login from './components/Login';
+import Cart from './components/Cart';
+
+import { ThemeProvider } from './context/ThemeContext';
+import { UserProvider } from './context/UserContext';
+import { LanguageProvider } from './context/LanguageContext';
+import { AuthProvider } from './context/AuthContext';
+import { CartProvider } from './context/CartContext';
+
+function App() {
+
+    return (
+        <ThemeProvider>
+            <UserProvider>
+                <LanguageProvider>
+                    <AuthProvider>
+                        <CartProvider>
+
+                            <h1>React useContext Assignment</h1>
+
+                            <Theme />
+                            <hr />
+
+                            <User />
+                            <hr />
+
+                            <Language />
+                            <hr />
+
+                            <Login />
+                            <hr />
+
+                            <Cart />
+
+                        </CartProvider>
+                    </AuthProvider>
+                </LanguageProvider>
+            </UserProvider>
+        </ThemeProvider>
+    );
 }
 
-export default App
+export default App;
 
 
 
