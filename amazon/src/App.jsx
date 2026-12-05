@@ -190,20 +190,142 @@
 
 
 
-//Formhandling //
+// import React from 'react'
+
+// import UserPage from './pages/UserPage'
+// import { UserProvider } from './context/UserContext'
+// const App = () => {
+//   return (
+    
+
+
+//      <UserProvider>
+
+//   <UserPage/>
+
+//   </UserProvider>
+    
+//   )
+// }
+
+// export default App
+
+
+
+
+
+
+
+
+
+// import React, { lazy,Suspense } from 'react'
+
+
+
+
+// const Applicationfilter = lazy(()=>import('../src/pages/Applicationfilter'))
+
+// const App = () => {
+//   return (
+
+   
+//     <>
+//       <Suspense fallback = {
+        
+//         <img src='https://cdn-icons-gif.flaticon.com/17905/17905699.gif'style={{height:400,width:400}}></img>
+//         }>
+
+
+//       <Applicationfilter/>
+
+      
+
+//       </Suspense>
+
+
+      
+//     </>
+//   )
+// }
+
+// export default App
+
+
+
+
+
+
+// import React, { lazy,Suspense } from 'react'
+// import AppRoutes from './routes/AppRoutes'
+
+
+// const HomePage = lazy(()=>import('../src/pages/HomePage'))
+// const App = () => {
+//   return (
+//     <div>
+//         {/* <Suspense fallback = {
+        
+//         <img src='https://cdn-icons-gif.flaticon.com/17905/17905699.gif'style={{height:400,width:400}}></img>
+//          }>
+
+
+//        <HomePage/>
+
+      
+
+//       </Suspense> */}
+
+
+//       <AppRoutes/>
+      
+//     </div>
+//   )
+// }
+
+// export default App
+
+
+
+
 import React from 'react'
-import Applicationfilter from './pages/Applicationfilter'
+import ShowScreen from './pages/ShowScreen'
 const App = () => {
   return (
     <div>
-      {/* <Formhandling/> */}
-
-      <Applicationfilter/>
+      <ShowScreen/>
     </div>
   )
 }
 
 export default App
+
+
+
+
+
+
+
+// import React from 'react'
+
+// const App = () => {
+//   return (
+//     <div onClick={()=>alert('grandparent')}>
+
+// <div onClick={()=>alert('parent')}>
+
+//   <button onClick={()=>alert('child')}>
+
+//     onClick
+//   </button>
+
+// </div>
+
+//     </div>
+//   )
+// }
+
+// export default App
+
 
 
 
@@ -255,3 +377,40 @@ export default App
 // }
 
 // export default App
+
+
+
+
+// import React, { useEffect, useState } from 'react'
+
+// const App = () => {
+//   const [search,setSearch]=useState('')
+
+//   useEffect(()=>{
+// const timer = setTimeout(() => {
+
+//   console.log('Search :', search)
+  
+// }, 500);
+
+// return ()=>{
+//   clearTimeout(timer)
+// }
+
+//   },[search])
+//   return (
+//     <div>   
+//       <h1>debouncing example</h1>
+
+//       <input 
+//       type="text" 
+//       placeholder='search here..'
+//       value={search}
+//       onChange={(e)=> setSearch(e.target.value)}/>
+      
+//     </div>
+//   )
+// }
+
+// export default App
+

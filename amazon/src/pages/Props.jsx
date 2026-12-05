@@ -69,8 +69,7 @@
 
 
 // import React from 'react'
-// import Employee from './pages/Employee'
-// const App = () => {
+// const Props = () => {
 //   return (
 //     <div style={{textAlign:'center',border:'12PX solid red',height:500,width:800}}>
 //       <h1>EMPLOYEE DETAILS</h1>
@@ -94,4 +93,19 @@
 //   )
 // }
 
-// export default App
+// export default Props
+
+
+
+
+
+import React from 'react'
+
+const Props = () => {
+  return (
+  <h2>rupees rupees</h2>
+  )
+}
+
+export default Props
+
